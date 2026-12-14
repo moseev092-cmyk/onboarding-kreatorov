@@ -51,6 +51,15 @@
       "icon": "users"
     },
     {
+      "id": "obuchenie-pavla",
+      "title": "Обучение Павла: как рассказать о Biorepair®",
+      "file": "obuchenie-pavla.md",
+      "step": true,
+      "stage": 2,
+      "time": "25 мин",
+      "icon": "graduation-cap"
+    },
+    {
       "id": "produkt",
       "title": "Что я рекламирую и что о нём можно говорить?",
       "file": "produkt.md",

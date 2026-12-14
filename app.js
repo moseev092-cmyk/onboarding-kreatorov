@@ -629,6 +629,20 @@
         root.dispatchEvent(new CustomEvent('answered', { bubbles: true }));
       });
     });
+    // Главы видео: кнопка с data-seek перематывает ближайшее видео выше
+    root.querySelectorAll('[data-seek]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var box = b.closest('.chapters');
+        var prev = box && box.previousElementSibling;
+        var v = prev && (prev.matches('video') ? prev : prev.querySelector('video'));
+        if (!v) return;
+        var t = +b.dataset.seek;
+        var go = function () { v.currentTime = t; v.play(); };
+        if (v.readyState >= 1) go();
+        else { v.addEventListener('loadedmetadata', go, { once: true }); v.preload = 'metadata'; v.load(); }
+        v.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
     root.querySelectorAll('pre > code.language-выбор-бренда').forEach(renderBrandPicker);
     root.querySelectorAll('pre > code.language-выбор-страны').forEach(function (c) { c.parentElement.remove(); });
     setTimeout(function () { applyCountry(root, load('countryPref') || (user && user.country) || 'all'); }, 0);

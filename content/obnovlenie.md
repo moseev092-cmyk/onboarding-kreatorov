@@ -4,7 +4,7 @@
 
 ## Поправить текст на странице
 
-1. Откройте репозиторий сайта: [https://github.com/biorepaircreator09-del/onboarding-kreatorov/tree/main/content](https://github.com/biorepaircreator09-del/onboarding-kreatorov/tree/main/content)
+1. Откройте репозиторий сайта: [https://github.com/moseev092-cmyk/onboarding-kreatorov/tree/main/content](https://github.com/moseev092-cmyk/onboarding-kreatorov/tree/main/content)
 2. Зайдите в папку `content` и откройте нужный файл (таблица ниже).
 3. Нажмите на значок карандаша ✏️ справа вверху («Edit this file»).
 4. Исправьте текст.
