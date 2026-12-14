@@ -19,7 +19,10 @@
     'ВАЖНО': { cls: 'important', label: 'Важно', icon: 'triangle-alert' },
     'МОЖНО': { cls: 'yes', label: 'Можно', icon: 'check' },
     'НЕЛЬЗЯ': { cls: 'no', label: 'Нельзя', icon: 'ban' },
-    'ОБЯЗАТЕЛЬНО': { cls: 'must', label: 'Обязательно', icon: 'target' },
+    'ОБЯЗАТЕЛЬНО': { cls: 'must', label: 'Обязательно: иначе вернут на правку', icon: 'target' },
+    'СТОП': { cls: 'no stop', label: 'Стоп: с этим ролик не выйдет', icon: 'ban' },
+    'СОВЕТ': { cls: 'yes', label: 'Совет: ролик станет сильнее', icon: 'lightbulb' },
+    'ВЫВОД': { cls: 'memo outro', label: 'Вывод', icon: 'pin' },
     'ИСТОЧНИК': { cls: 'source', label: 'Источник', icon: 'book-open' },
     'ПЕРВОИСТОЧНИК': { cls: 'origin', label: 'Где читать в первоисточнике', icon: 'book-open' },
     'ПАМЯТКА': { cls: 'memo', label: 'Памятка в работу', icon: 'pin' },
@@ -671,7 +674,7 @@
     pairCallouts(root);
 
     // Памятка из конца страницы встаёт наверх: сначала суть, потом подробности
-    var memo = root.querySelector('.callout.memo');
+    var memo = root.querySelector('.callout.memo:not(.outro)');
     var h1 = root.querySelector('h1');
     if (memo && h1) {
       memo.querySelector('.callout-title').innerHTML = icon('zap') + 'Коротко: главное за 30 секунд';
@@ -846,9 +849,9 @@
     if (page.type === 'quiz') {
       return load('quiz') ? null : { text: 'Сначала пройдите тест: ответьте на вопросы и нажмите «Проверить».', target: root.querySelector('.quiz .q') };
     }
-    var reels = root.querySelectorAll('.reel video');
+    var reels = root.querySelectorAll('.reels:not(.free) .reel video');
     if (reels.length) {
-      var seen = root.querySelectorAll('.reel.seen').length;
+      var seen = root.querySelectorAll('.reels:not(.free) .reel.seen').length;
       var need = Math.min(2, reels.length);
       if (seen < need) return { text: 'Сначала посмотрите хотя бы ' + (need === 2 ? 'два ролика' : 'один ролик') + ' — так будет понятно, о чём следующие шаги. Просмотрено: ' + seen + ' из ' + need + '.', target: root.querySelector('.reel:not(.seen)') };
     }
@@ -1027,7 +1030,7 @@
     var tools = '<section class="home-sec"><h2>Под рукой в работе</h2><div class="tool-cards">' +
       tool('katalog-belukha', 'leaf', 'Каталог «Предгорий Белухи»', '91 позиция: вкус, состав, заварка, идеи роликов') +
       tool('katalog-biorepair', 'dental', 'Каталог Biorepair®', '33 позиции: чем отличается и как говорить') +
-      tool('pravila', 'list-checks', 'Можно и нельзя', 'Все правила обоих брендов на одной странице') +
+      tool('pravila', 'list-checks', 'Правила', 'Все правила обоих брендов по важности: стоп, обязательно, совет') +
       tool('materialy', 'folder-open', 'Рабочие материалы', 'Таблицы, шаблоны, брендбуки, соцсети') +
       tool('faq', 'circle-help', 'Вопросы и контакты', 'Процесс, сдача, правки и к кому обращаться') +
       '</div></section>';

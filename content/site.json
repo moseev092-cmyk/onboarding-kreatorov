@@ -38,7 +38,7 @@
       "file": "start.md",
       "step": true,
       "stage": 1,
-      "time": "4 мин",
+      "time": "5 мин",
       "icon": "compass"
     },
     {
@@ -47,17 +47,8 @@
       "file": "auditoriya.md",
       "step": true,
       "stage": 2,
-      "time": "5 мин",
+      "time": "6 мин",
       "icon": "users"
-    },
-    {
-      "id": "obuchenie-pavla",
-      "title": "Обучение Павла: как рассказать о Biorepair®",
-      "file": "obuchenie-pavla.md",
-      "step": true,
-      "stage": 2,
-      "time": "25 мин",
-      "icon": "graduation-cap"
     },
     {
       "id": "produkt",
@@ -65,7 +56,7 @@
       "file": "produkt.md",
       "step": true,
       "stage": 2,
-      "time": "15 мин",
+      "time": "12 мин",
       "icon": "package"
     },
     {
@@ -74,7 +65,7 @@
       "file": "golos.md",
       "step": true,
       "stage": 2,
-      "time": "4 мин",
+      "time": "8 мин",
       "icon": "message-circle"
     },
     {
@@ -83,7 +74,7 @@
       "file": "obrazy.md",
       "step": true,
       "stage": 2,
-      "time": "5 мин",
+      "time": "7 мин",
       "icon": "camera"
     },
     {
@@ -110,7 +101,7 @@
       "file": "quiz.json",
       "step": true,
       "stage": 4,
-      "time": "8 мин",
+      "time": "5 мин",
       "type": "quiz",
       "icon": "graduation-cap"
     },
@@ -137,7 +128,7 @@
     {
       "id": "pravila",
       "icon": "list-checks",
-      "title": "Можно и нельзя: шпаргалка",
+      "title": "Правила: стоп, обязательно, совет",
       "file": "pravila.md",
       "group": "Инструменты"
     },
@@ -169,7 +160,8 @@
     "shablony": "materialy",
     "primery": "roliki",
     "scenariy": "proizvodstvo",
-    "sdacha": "proizvodstvo"
+    "sdacha": "proizvodstvo",
+    "obuchenie-pavla": "produkt"
   },
   "loginPosters": [
     "video/DddR1gxtb-1.jpg",
