@@ -7,11 +7,10 @@
 
 ## Видео
 
-Так это выглядит в роликах, которые набрали больше всего просмотров: светлый кадр, дружелюбные люди, продукт на виду.
+Ролик «Предгорий Белухи», который набрал в 6,8 раза больше обычного. Белый фон, два прозрачных стакана, виден цвет настоя, ничего лишнего.
 
 <div class="reels free">
-<figure class="reel"><video src="video/DcBZZIHuFnY.mp4" poster="video/DcBZZIHuFnY.jpg" controls playsinline preload="none"></video><figcaption><b>Предгорья Белухи</b>Чистый стол, прозрачный чай, дневной свет.</figcaption></figure>
-<figure class="reel"><video src="video/DdWluSmIuy6.mp4" poster="video/DdWluSmIuy6.jpg" controls playsinline preload="none"></video><figcaption><b>Biorepair®</b>Светлая ванная, крупный план, ничего лишнего.</figcaption></figure>
+<figure class="reel"><video src="video/DcBZZIHuFnY.mp4" poster="video/DcBZZIHuFnY.jpg" controls playsinline preload="none"></video><figcaption><b>Предгорья Белухи</b>«Где чай заварится быстрее?», 11 секунд.</figcaption></figure>
 </div>
 
 ## Примеры

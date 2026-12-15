@@ -26,11 +26,6 @@
 
 ### Текст на экране: 1–5 слов
 
-<div class="prod-grid">
-<figure><img src="video/Db5u6MfM_0O.jpg" alt="Кадр ролика «Предгорий Белухи»" loading="lazy"><figcaption><b>Коротко и сбоку</b>Текст не закрывает лицо и продукт</figcaption></figure>
-<figure><img src="video/DddR1gxtb-1.jpg" alt="Кадр ролика Biorepair®" loading="lazy"><figcaption><b>Читается за секунду</b>Один вопрос, который зритель задаёт себе сам</figcaption></figure>
-</div>
-
 > [!ТАК] Работает
 > «Можно медленнее» · «Здесь не торопятся» · «Белизна после кофе»
 

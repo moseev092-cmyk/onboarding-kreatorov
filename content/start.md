@@ -7,7 +7,7 @@
 
 ## Видео
 
-**Предгорья Белухи.** Так выглядит удачный ролик бренда: семья, чай и уют. [Видео о бренде целиком](https://vkvideo.ru/video-228094353_456239030) есть в VK.
+**Предгорья Белухи.** Так выглядит удачный ролик бренда: пара за чаем и бытовая мелочь с юмором. [Видео о бренде целиком](https://vkvideo.ru/video-228094353_456239030) есть в VK.
 
 <div class="reels free">
 <figure class="reel"><video src="video/DcT0xJxO6nO.mp4" poster="video/DcT0xJxO6nO.jpg" controls playsinline preload="none"></video><figcaption><b>Предгорья Белухи</b>Семейный скетч, 7 секунд.</figcaption></figure>
